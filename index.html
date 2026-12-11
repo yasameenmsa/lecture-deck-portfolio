@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dr. Azzam Alarab — Medical Lecture Deck Portfolio</title>
-<meta name="description" content="Sample lecture decks designed from Rehabilitation of the Spine (Liebenson, 2nd Ed.): 16:9 academic slides with book figures, native tables, full speaker notes and QA-verified layout.">
+<title>Yasmeen — Book-to-Slides Portfolio</title>
+<meta name="description" content="Portfolio by Yasmeen: textbooks and PDFs converted into classroom-ready PowerPoint lecture decks — with the book's own figures, rebuilt tables, full speaker notes and QA-verified layout.">
 <style>
   :root{
     --navy:#0E2236; --navy2:#17324B; --teal:#1F7A8C; --teal-d:#145C6B;
@@ -19,27 +19,40 @@
   a{color:var(--teal-d)}
   .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
   /* top bar */
-  .topbar{background:var(--navy);color:#D7E0E8;padding:10px 0;font-size:.95rem}
+  .topbar{background:var(--navy);color:#D7E0E8;padding:12px 0;font-size:.95rem}
   .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-  .topbar .ar{direction:rtl;font-family:Arial,sans-serif;color:var(--gold);font-weight:bold}
-  .topbar .en{letter-spacing:2px;font-size:.8rem;color:#9FB2C2}
+  .brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none}
+  .brand .mark{width:40px;height:40px;border-radius:11px;background:var(--gold);color:var(--navy);font-family:"Segoe UI",sans-serif;font-weight:bold;font-size:1.35rem;display:flex;align-items:center;justify-content:center}
+  .brand .bname{font-family:"Segoe UI",sans-serif;font-weight:bold;font-size:1.15rem;line-height:1.15}
+  .brand .bsub{font-size:.78rem;letter-spacing:2px;color:#9FB2C2;text-transform:uppercase}
   .topbar nav a{color:#fff;text-decoration:none;margin-left:18px;font-weight:bold}
   .topbar nav a:hover{color:var(--gold)}
   /* hero */
   .hero{background:linear-gradient(135deg,var(--navy) 55%,var(--navy2));color:#fff;padding:64px 0 56px;border-bottom:6px solid var(--gold)}
   .hero .kicker{color:var(--gold);font-weight:bold;letter-spacing:2px;font-size:.85rem;text-transform:uppercase}
   .hero h1{color:#fff;font-size:2.7rem;line-height:1.15;margin:.4rem 0 .8rem}
-  .hero p.lead{color:#D5DEE6;font-size:1.15rem;max-width:760px;margin:0 0 22px}
-  .chips{display:flex;gap:10px;flex-wrap:wrap}
+  .hero p.lead{color:#D5DEE6;font-size:1.15rem;max-width:780px;margin:0 0 22px}
+  .chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
   .chip{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:7px 16px;font-size:.92rem}
   .chip b{color:var(--gold)}
-  .hero .ar-big{direction:rtl;text-align:right;font-family:Arial,sans-serif;color:var(--gold);font-size:1.3rem;font-weight:bold;margin-top:26px}
+  .hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-block;text-decoration:none;font-weight:bold;border-radius:10px;padding:12px 22px;font-size:1rem}
+  .btn.primary{background:var(--teal);color:#fff}
+  .btn.primary:hover{background:var(--teal-d)}
+  .btn.gold{background:var(--gold);color:var(--navy)}
+  .btn.ghost{background:var(--light);color:var(--navy);border:1px solid var(--light2)}
   /* sections */
   section{padding:56px 0}
   section.alt{background:var(--light)}
   .eyebrow{color:var(--gold);font-weight:bold;letter-spacing:2px;font-size:.8rem;text-transform:uppercase}
-  .section-lead{color:var(--mid);max-width:820px;font-size:1.05rem}
-  /* showcase cards */
+  .section-lead{color:var(--mid);max-width:840px;font-size:1.05rem}
+  /* services */
+  .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}
+  .svc{background:#fff;border:1px solid var(--light2);border-radius:var(--radius);padding:20px}
+  .svc h3{font-size:1.12rem}
+  .svc p{color:var(--mid);margin:0;font-size:.97rem}
+  .svc .ic{font-size:1.6rem;margin-bottom:6px}
+  /* style showcase */
   .showcase{background:#fff;border:1px solid var(--light2);border-radius:var(--radius);overflow:hidden;box-shadow:0 10px 30px rgba(14,34,54,.08);margin-top:26px}
   .showcase .head{background:var(--navy);color:#fff;padding:22px 26px;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
   .showcase .head h3{color:#fff;font-size:1.5rem;margin:0}
@@ -61,12 +74,19 @@
   .gallery figure:hover img{transform:translateY(-3px);box-shadow:0 14px 28px rgba(14,34,54,.18)}
   .gallery figcaption{color:var(--mid);font-size:.88rem;margin-top:6px;text-align:center}
   .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px;align-items:center}
-  .btn{display:inline-block;text-decoration:none;font-weight:bold;border-radius:10px;padding:12px 22px;font-size:1rem}
-  .btn.primary{background:var(--teal);color:#fff}
-  .btn.primary:hover{background:var(--teal-d)}
-  .btn.ghost{background:var(--light);color:var(--navy);border:1px solid var(--light2)}
-  .btn.gold{background:var(--gold);color:var(--navy)}
   .note{color:var(--mid);font-size:.92rem;margin-top:14px}
+  /* future styles */
+  .styles{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:24px}
+  .style-card{border-radius:var(--radius);padding:22px;border:1px solid var(--light2);background:#fff}
+  .style-card.live{border-top:6px solid var(--gold);box-shadow:0 10px 26px rgba(14,34,54,.07)}
+  .style-card.soon{border:2px dashed var(--light2);background:var(--light)}
+  .style-card h3{font-size:1.15rem}
+  .style-card p{color:var(--mid);font-size:.96rem;margin:.4rem 0 0}
+  .style-card .tag{display:inline-block;font-size:.78rem;font-weight:bold;letter-spacing:1px;text-transform:uppercase;border-radius:999px;padding:4px 12px;margin-bottom:10px}
+  .tag.now{background:var(--teal);color:#fff}
+  .tag.soon-tag{background:var(--light2);color:var(--mid)}
+  .palette{display:flex;gap:8px;margin-top:12px}
+  .palette span{width:30px;height:30px;border-radius:8px;border:1px solid rgba(0,0,0,.12)}
   /* process */
   .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:26px}
   .step{background:#fff;border:1px solid var(--light2);border-top:6px solid var(--teal);border-radius:var(--radius);padding:20px}
@@ -82,11 +102,14 @@
   .spec .card{background:var(--light);border-radius:var(--radius);padding:20px}
   .swatches{display:flex;gap:10px;margin-top:8px}
   .sw{width:44px;height:44px;border-radius:10px;border:1px solid rgba(0,0,0,.12)}
-  /* footer */
-  footer{background:var(--navy);color:#B9C9D6;padding:36px 0;border-top:6px solid var(--gold)}
+  /* cta + footer */
+  .cta-band{background:linear-gradient(135deg,var(--teal-d),var(--navy));color:#fff;border-radius:var(--radius);padding:36px;text-align:center}
+  .cta-band h2{color:#fff}
+  .cta-band p{color:#D5DEE6;max-width:640px;margin:0 auto 20px}
+  footer{background:var(--navy);color:#B9C9D6;padding:34px 0;border-top:6px solid var(--gold)}
   footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center}
-  footer .name{color:#fff;font-family:"Segoe UI",sans-serif;font-size:1.25rem;font-weight:bold}
-  footer .ar{direction:rtl;font-family:Arial,sans-serif;color:var(--gold);font-weight:bold;font-size:1.1rem}
+  footer .name{color:#fff;font-family:"Segoe UI",sans-serif;font-size:1.2rem;font-weight:bold}
+  footer a{color:var(--gold)}
   /* lightbox */
   .lb{position:fixed;inset:0;background:rgba(8,20,33,.92);display:none;align-items:center;justify-content:center;z-index:50;padding:20px}
   .lb.open{display:flex}
@@ -99,47 +122,108 @@
 
 <div class="topbar">
   <div class="wrap">
-    <div>
-      <span class="ar">جامعة فلسطين الأهلية</span><br>
-      <span class="en">PALESTINE AHLIYYA UNIVERSITY</span>
-    </div>
+    <a class="brand" href="#top">
+      <span class="mark">Y</span>
+      <span><span class="bname">Yasmeen</span><br><span class="bsub">Book-to-Slides Studio</span></span>
+    </a>
     <nav>
-      <a href="#ch1">Sample · Ch1</a>
-      <a href="#ch39">Sample · Ch39</a>
+      <a href="#styles">Design Styles</a>
+      <a href="#samples">Samples</a>
       <a href="#process">Process</a>
-      <a href="#spec">Design Spec</a>
+      <a href="#order">Order</a>
     </nav>
   </div>
 </div>
 
-<header class="hero">
+<header class="hero" id="top">
   <div class="wrap">
-    <div class="kicker">Medical Lecture Deck Portfolio</div>
-    <h1>University lecture decks,<br>designed slide by slide.</h1>
-    <p class="lead">Professional 16:9 PowerPoint decks built from the source book’s own
-      figures and tables — one idea per slide, action take-away titles, full speaker
-      notes, and layout verified by automated QA gates before delivery.</p>
+    <div class="kicker">Book-to-Slides Conversion Service</div>
+    <h1>Your book, turned into<br>classroom-ready slides.</h1>
+    <p class="lead">I convert textbooks and PDFs into professional 16:9 PowerPoint lecture decks —
+      built from the book’s own figures and tables, with full speaker notes and QA-verified layout.
+      You teach from the slides; I handle the design.</p>
     <div class="chips">
-      <span class="chip"><b>Source</b> Rehabilitation of the Spine, 2nd Ed. (Liebenson)</span>
-      <span class="chip"><b>Format</b> 16:9 · PDF + PowerPoint + Outline</span>
-      <span class="chip"><b>Full series</b> 39 chapters · 1,802 slides</span>
-      <span class="chip"><b>Shown here</b> First &amp; last chapter samples</span>
+      <span class="chip"><b>Deliverables</b> PowerPoint + PDF preview + outline</span>
+      <span class="chip"><b>Full series delivered</b> 39 chapters · 1,802 slides</span>
+      <span class="chip"><b>QA</b> 5 automated layout gates per deck</span>
+      <span class="chip"><b>Shown below</b> First &amp; last chapter samples</span>
     </div>
-    <div class="ar-big">إعداد وتقديم الدكتور عزام العرب</div>
+    <div class="cta">
+      <a class="btn gold" href="#samples">See the samples</a>
+      <a class="btn primary" href="#process">How it works</a>
+    </div>
   </div>
 </header>
 
-<section id="ch1">
+<section id="services">
   <div class="wrap">
-    <div class="eyebrow">Sample 01 — First chapter</div>
-    <h2>Chapter 1 · Active Care: Its Place in the Management of Spinal Disorders</h2>
-    <p class="section-lead">The opening chapter of the book — why active, patient-centred care
-      replaces passive modalities, illustrated with the book’s own figures and rebuilt tables.</p>
+    <div class="eyebrow">What I do</div>
+    <h2>From PDF to lecture deck — done for you</h2>
+    <p class="section-lead">Send your book or chapter PDFs. I return complete, teachable slide decks —
+      not automated text dumps. Every deck is planned slide by slide and checked before delivery.</p>
+    <div class="services">
+      <div class="svc"><div class="ic">📖</div><h3>Book-to-deck conversion</h3><p>Full chapters or whole books restructured into one-idea-per-slide decks with action take-away titles.</p></div>
+      <div class="svc"><div class="ic">🖼️</div><h3>Real book figures</h3><p>Figures extracted from your PDF at 300 dpi, cropped and captioned — plus tables rebuilt as native, editable PowerPoint tables.</p></div>
+      <div class="svc"><div class="ic">🎙️</div><h3>Speaker notes</h3><p>Every slide carries detailed presenter notes: evidence, numbers and teaching points stay off the slide but never get lost.</p></div>
+      <div class="svc"><div class="ic">✅</div><h3>QA-verified layout</h3><p>Automated checks for bounds, overlaps, font floors and rendered spill — decks ship only when every gate passes.</p></div>
+    </div>
+  </div>
+</section>
 
-    <article class="showcase">
+<section id="styles" class="alt">
+  <div class="wrap">
+    <div class="eyebrow">Design styles</div>
+    <h2>One service, many looks</h2>
+    <p class="section-lead">Every book gets a look that fits its subject and audience. New design styles —
+      different palettes and layouts — are added to this portfolio as they are produced; each gets its own
+      sample gallery and downloadable files below.</p>
+    <div class="styles">
+      <div class="style-card live">
+        <span class="tag now">Available now</span>
+        <h3>Style 01 — Executive Academic</h3>
+        <p>Navy / teal / gold, restrained and formal. Built for university lectures: section dividers,
+        stat cards, figure slides and native tables. Samples: Chapter 1 &amp; Chapter 39 below.</p>
+        <div class="palette">
+          <span style="background:#0E2236" title="Navy"></span>
+          <span style="background:#1F7A8C" title="Teal"></span>
+          <span style="background:#C4932A" title="Gold"></span>
+          <span style="background:#F4F6F8" title="Light"></span>
+        </div>
+      </div>
+      <div class="style-card soon">
+        <span class="tag soon-tag">Coming soon</span>
+        <h3>Style 02 — Minimal Light</h3>
+        <p>A clean, airy light theme with generous whitespace and a single accent color.
+        Sample gallery will appear here when the first deck in this style is ready.</p>
+      </div>
+      <div class="style-card soon">
+        <span class="tag soon-tag">Coming soon</span>
+        <h3>Style 03 — Bold &amp; Colorful</h3>
+        <p>Higher-energy palettes and layouts for engaging, visual teaching.
+        Sample gallery will appear here when the first deck in this style is ready.</p>
+      </div>
+      <div class="style-card soon">
+        <span class="tag soon-tag">Coming soon</span>
+        <h3>Style 04 — Dark Cinematic</h3>
+        <p>Dark-ground decks with high-contrast type and full-bleed imagery.
+        Sample gallery will appear here when the first deck in this style is ready.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="samples">
+  <div class="wrap">
+    <div class="eyebrow">Style 01 samples — Executive Academic</div>
+    <h2>Sample decks: first &amp; last chapter</h2>
+    <p class="section-lead">Two complete sample decks from a finished 39-chapter series
+      (<i>Rehabilitation of the Spine</i>, 2nd Edition) — the first chapter and the closing chapter —
+      shown with slide galleries and downloadable files.</p>
+
+    <article class="showcase" id="ch1">
       <div class="head">
         <div>
-          <h3>Active Care — Its Place in the Management of Spinal Disorders</h3>
+          <h3>Chapter 1 · Active Care: Its Place in the Management of Spinal Disorders</h3>
           <div class="sub">Craig Liebenson · Rehabilitation of the Spine, 2nd Edition (2006)</div>
         </div>
         <span class="badge">64 slides</span>
@@ -154,7 +238,7 @@
         <ul class="feat">
           <li>Seven sections build the case for reactivation: the diagnostic dilemma, sub-classification, the four rationales for staying active, the deconditioning syndrome, the harms of bed rest, a patient-centred approach, and the trial evidence.</li>
           <li>Executive slide rules: one idea per slide, action titles, ≤6 short bullets, ≥18pt body text, 30–40% whitespace.</li>
-          <li>Every slide carries attribution — presenter, university (Arabic + English), book reference and slide number.</li>
+          <li>Consistent chrome on every slide: section number, book reference, presenter credit and slide number.</li>
         </ul>
         <div class="gallery">
           <figure><img src="assets/img01.jpg" alt="Ch1 title slide"><figcaption>Title slide</figcaption></figure>
@@ -168,24 +252,15 @@
           <a class="btn primary" href="files/SAMPLE-01-First-Ch1-Example-University-Lecture-PREVIEW.pdf">View PDF preview</a>
           <a class="btn gold" href="files/SAMPLE-01-First-Ch1-Example-University-Lecture.pptx" download>Download PowerPoint</a>
         </div>
-        <p class="note">Privacy note: inside the sample files the presenter/university names are replaced with examples
-        (“Example University / Dr. Example”). The production originals carry the real attribution throughout.</p>
+        <p class="note">Sample files are anonymized for preview: presenter and university names inside them are
+        examples (“Example University / Dr. Example”). Production decks carry the client’s real attribution throughout.</p>
       </div>
     </article>
-  </div>
-</section>
 
-<section id="ch39" class="alt">
-  <div class="wrap">
-    <div class="eyebrow">Sample 39 — Last chapter</div>
-    <h2>Chapter 39 · From Guidelines to Practice: What is the Practitioner’s Role?</h2>
-    <p class="section-lead">The book’s closing chapter — putting guidelines into real clinical
-      practice, with the audit cycle and implementation toolkit as the finale.</p>
-
-    <article class="showcase">
+    <article class="showcase" id="ch39">
       <div class="head">
         <div>
-          <h3>From Guidelines to Practice: What is the Practitioner’s Role?</h3>
+          <h3>Chapter 39 · From Guidelines to Practice: What is the Practitioner’s Role?</h3>
           <div class="sub">Alan Breen · Rehabilitation of the Spine, 2nd Edition (2006)</div>
         </div>
         <span class="badge">41 slides</span>
@@ -212,42 +287,35 @@
           <a class="btn primary" href="files/SAMPLE-39-Last-Ch39-Example-University-Lecture-PREVIEW.pdf">View PDF preview</a>
           <a class="btn gold" href="files/SAMPLE-39-Last-Ch39-Example-University-Lecture.pptx" download>Download PowerPoint</a>
         </div>
-        <p class="note">Privacy note: inside the sample files the presenter/university names are replaced with examples
-        (“Example University / Dr. Example”). The production originals carry the real attribution throughout.</p>
+        <p class="note">Sample files are anonymized for preview: presenter and university names inside them are
+        examples (“Example University / Dr. Example”). Production decks carry the client’s real attribution throughout.</p>
       </div>
     </article>
   </div>
 </section>
 
-<section id="process">
+<section id="process" class="alt">
   <div class="wrap">
-    <div class="eyebrow">How the decks are made</div>
+    <div class="eyebrow">How it works</div>
     <h2>From book PDF to classroom-ready deck</h2>
     <div class="steps">
-      <div class="step"><div class="n">01</div><h3>Extract</h3><p>Chapter text and figures are extracted from the source PDF at 300 dpi; every figure is cropped and visually verified.</p></div>
+      <div class="step"><div class="n">01</div><h3>Extract</h3><p>Chapter text and figures are extracted from your PDF at 300 dpi; every figure is cropped and visually verified.</p></div>
       <div class="step"><div class="n">02</div><h3>Plan</h3><p>One idea per slide with action take-away titles; dense material is split across slides instead of shrinking text.</p></div>
-      <div class="step"><div class="n">03</div><h3>Build</h3><p>16:9 decks in a strict design system — book figures, native tables, cards and stats instead of walls of text.</p></div>
+      <div class="step"><div class="n">03</div><h3>Build</h3><p>16:9 decks in your chosen design style — book figures, native tables, cards and stats instead of walls of text.</p></div>
       <div class="step"><div class="n">04</div><h3>QA gates</h3><p>Automated checks for bounds, picture/text overlap, font floors, text coverage and rendered-word spill — all must pass.</p></div>
-      <div class="step"><div class="n">05</div><h3>Deliver</h3><p>PowerPoint + PDF preview + text outline, with speaker notes on every slide and attribution throughout.</p></div>
+      <div class="step"><div class="n">05</div><h3>Deliver</h3><p>PowerPoint + PDF preview + text outline, with speaker notes on every slide, ready for your lecture hall.</p></div>
     </div>
-  </div>
-</section>
 
-<section id="spec" class="alt">
-  <div class="wrap">
-    <div class="eyebrow">Design system</div>
-    <h2>Consistent by rule, not by taste</h2>
     <div class="spec">
       <div class="card">
-        <h3>Palette</h3>
-        <p>One dark, one primary, one accent — red is reserved for semantic alerts only.</p>
+        <h3>Design styles</h3>
+        <p>Pick a palette and layout — Executive Academic (shown above), Minimal Light, Bold &amp; Colorful, or Dark Cinematic. New styles are added to this portfolio over time.</p>
         <div class="swatches">
-          <span class="sw" style="background:#0E2236" title="Navy #0E2236"></span>
-          <span class="sw" style="background:#1F7A8C" title="Teal #1F7A8C"></span>
-          <span class="sw" style="background:#C4932A" title="Gold #C4932A"></span>
-          <span class="sw" style="background:#F4F6F8" title="Light #F4F6F8"></span>
+          <span class="sw" style="background:#0E2236" title="Navy"></span>
+          <span class="sw" style="background:#1F7A8C" title="Teal"></span>
+          <span class="sw" style="background:#C4932A" title="Gold"></span>
+          <span class="sw" style="background:#F4F6F8" title="Light"></span>
         </div>
-        <p><b>Navy</b> #0E2236 · <b>Teal</b> #1F7A8C · <b>Gold</b> #C4932A</p>
       </div>
       <div class="card">
         <h3>Typography</h3>
@@ -259,9 +327,20 @@
         <p>≤6 bullets ≈6 words each · no paragraph over 2 lines · 30–40% whitespace · detail lives in speaker notes.</p>
       </div>
       <div class="card">
-        <h3>Attribution</h3>
-        <p>Presenter + university lockup on the title slide, footer trio on every content slide, and document core properties.</p>
+        <h3>Your attribution</h3>
+        <p>Your name and institution on the title slide and on every slide footer — sample decks above use example names only.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="order">
+  <div class="wrap">
+    <div class="cta-band">
+      <h2>Have a book to teach from?</h2>
+      <p>Send your PDF and get back a complete, QA-verified slide deck — chapter by chapter or as a full series.
+      Start with one chapter as a sample, then scale to the whole book.</p>
+      <a class="btn gold" href="https://github.com/yasameenmsa">Find me on GitHub</a>
     </div>
   </div>
 </section>
@@ -269,10 +348,10 @@
 <footer>
   <div class="wrap">
     <div>
-      <div class="name">Prepared &amp; presented by Dr. Azzam Alarab</div>
-      <div>Medical lecture decks · Rehabilitation of the Spine, 2nd Edition — sample portfolio: first &amp; last chapters.</div>
+      <div class="name">Yasmeen — Book-to-Slides Studio</div>
+      <div>Textbook-to-PowerPoint conversion · figures, tables &amp; speaker notes included.</div>
     </div>
-    <div class="ar">جامعة فلسطين الأهلية</div>
+    <div>Sample portfolio: first &amp; last chapters of a completed 39-chapter series.</div>
   </div>
 </footer>
 
