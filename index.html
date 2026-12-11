@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Azzam Alarab — Medical Lecture Deck Portfolio</title>
+<meta name="description" content="Sample lecture decks designed from Rehabilitation of the Spine (Liebenson, 2nd Ed.): 16:9 academic slides with book figures, native tables, full speaker notes and QA-verified layout.">
+<style>
+  :root{
+    --navy:#0E2236; --navy2:#17324B; --teal:#1F7A8C; --teal-d:#145C6B;
+    --gold:#C4932A; --light:#F4F6F8; --light2:#E7EDF1; --mid:#5D6E7E; --dark:#1B2A38;
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Calibri,"Segoe UI",Arial,sans-serif;color:var(--dark);background:#fff;line-height:1.55}
+  h1,h2,h3{font-family:"Segoe UI",Calibri,Arial,sans-serif;color:var(--navy);margin:0 0 .5rem}
+  h2{font-size:1.9rem}
+  a{color:var(--teal-d)}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+  /* top bar */
+  .topbar{background:var(--navy);color:#D7E0E8;padding:10px 0;font-size:.95rem}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  .topbar .ar{direction:rtl;font-family:Arial,sans-serif;color:var(--gold);font-weight:bold}
+  .topbar .en{letter-spacing:2px;font-size:.8rem;color:#9FB2C2}
+  .topbar nav a{color:#fff;text-decoration:none;margin-left:18px;font-weight:bold}
+  .topbar nav a:hover{color:var(--gold)}
+  /* hero */
+  .hero{background:linear-gradient(135deg,var(--navy) 55%,var(--navy2));color:#fff;padding:64px 0 56px;border-bottom:6px solid var(--gold)}
+  .hero .kicker{color:var(--gold);font-weight:bold;letter-spacing:2px;font-size:.85rem;text-transform:uppercase}
+  .hero h1{color:#fff;font-size:2.7rem;line-height:1.15;margin:.4rem 0 .8rem}
+  .hero p.lead{color:#D5DEE6;font-size:1.15rem;max-width:760px;margin:0 0 22px}
+  .chips{display:flex;gap:10px;flex-wrap:wrap}
+  .chip{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:7px 16px;font-size:.92rem}
+  .chip b{color:var(--gold)}
+  .hero .ar-big{direction:rtl;text-align:right;font-family:Arial,sans-serif;color:var(--gold);font-size:1.3rem;font-weight:bold;margin-top:26px}
+  /* sections */
+  section{padding:56px 0}
+  section.alt{background:var(--light)}
+  .eyebrow{color:var(--gold);font-weight:bold;letter-spacing:2px;font-size:.8rem;text-transform:uppercase}
+  .section-lead{color:var(--mid);max-width:820px;font-size:1.05rem}
+  /* showcase cards */
+  .showcase{background:#fff;border:1px solid var(--light2);border-radius:var(--radius);overflow:hidden;box-shadow:0 10px 30px rgba(14,34,54,.08);margin-top:26px}
+  .showcase .head{background:var(--navy);color:#fff;padding:22px 26px;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+  .showcase .head h3{color:#fff;font-size:1.5rem;margin:0}
+  .showcase .head .sub{color:#B9C9D6;font-size:.95rem;margin-top:4px}
+  .badge{background:var(--gold);color:var(--navy);font-weight:bold;border-radius:999px;padding:6px 16px;font-size:.9rem;white-space:nowrap}
+  .showcase .body{padding:24px 26px}
+  .meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:0 0 20px}
+  .meta .m{background:var(--light);border-left:5px solid var(--teal);border-radius:8px;padding:12px 16px}
+  .meta .m:nth-child(2){border-left-color:var(--gold)}
+  .meta .m:nth-child(3){border-left-color:var(--navy)}
+  .meta .m:nth-child(4){border-left-color:var(--teal-d)}
+  .meta .k{font-size:.78rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--mid);font-weight:bold}
+  .meta .v{font-size:1.05rem;color:var(--navy);font-weight:bold}
+  ul.feat{margin:0 0 20px;padding-left:22px;color:var(--dark)}
+  ul.feat li{margin:.3rem 0}
+  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+  .gallery figure{margin:0;cursor:zoom-in}
+  .gallery img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--light2);transition:transform .18s ease, box-shadow .18s ease}
+  .gallery figure:hover img{transform:translateY(-3px);box-shadow:0 14px 28px rgba(14,34,54,.18)}
+  .gallery figcaption{color:var(--mid);font-size:.88rem;margin-top:6px;text-align:center}
+  .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px;align-items:center}
+  .btn{display:inline-block;text-decoration:none;font-weight:bold;border-radius:10px;padding:12px 22px;font-size:1rem}
+  .btn.primary{background:var(--teal);color:#fff}
+  .btn.primary:hover{background:var(--teal-d)}
+  .btn.ghost{background:var(--light);color:var(--navy);border:1px solid var(--light2)}
+  .btn.gold{background:var(--gold);color:var(--navy)}
+  .note{color:var(--mid);font-size:.92rem;margin-top:14px}
+  /* process */
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:26px}
+  .step{background:#fff;border:1px solid var(--light2);border-top:6px solid var(--teal);border-radius:var(--radius);padding:20px}
+  .step:nth-child(2){border-top-color:var(--gold)}
+  .step:nth-child(3){border-top-color:var(--navy)}
+  .step:nth-child(4){border-top-color:var(--teal-d)}
+  .step:nth-child(5){border-top-color:var(--gold)}
+  .step .n{font-family:"Segoe UI",sans-serif;font-size:1.8rem;font-weight:bold;color:var(--light2)}
+  .step h3{font-size:1.12rem}
+  .step p{color:var(--mid);margin:0;font-size:.97rem}
+  /* spec */
+  .spec{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:24px}
+  .spec .card{background:var(--light);border-radius:var(--radius);padding:20px}
+  .swatches{display:flex;gap:10px;margin-top:8px}
+  .sw{width:44px;height:44px;border-radius:10px;border:1px solid rgba(0,0,0,.12)}
+  /* footer */
+  footer{background:var(--navy);color:#B9C9D6;padding:36px 0;border-top:6px solid var(--gold)}
+  footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center}
+  footer .name{color:#fff;font-family:"Segoe UI",sans-serif;font-size:1.25rem;font-weight:bold}
+  footer .ar{direction:rtl;font-family:Arial,sans-serif;color:var(--gold);font-weight:bold;font-size:1.1rem}
+  /* lightbox */
+  .lb{position:fixed;inset:0;background:rgba(8,20,33,.92);display:none;align-items:center;justify-content:center;z-index:50;padding:20px}
+  .lb.open{display:flex}
+  .lb img{max-width:96vw;max-height:92vh;border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+  .lb .x{position:absolute;top:16px;right:22px;color:#fff;font-size:2rem;background:none;border:0;cursor:pointer}
+  @media (max-width:640px){ .hero h1{font-size:2rem} h2{font-size:1.5rem} }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div>
+      <span class="ar">جامعة فلسطين الأهلية</span><br>
+      <span class="en">PALESTINE AHLIYYA UNIVERSITY</span>
+    </div>
+    <nav>
+      <a href="#ch1">Sample · Ch1</a>
+      <a href="#ch39">Sample · Ch39</a>
+      <a href="#process">Process</a>
+      <a href="#spec">Design Spec</a>
+    </nav>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">Medical Lecture Deck Portfolio</div>
+    <h1>University lecture decks,<br>designed slide by slide.</h1>
+    <p class="lead">Professional 16:9 PowerPoint decks built from the source book’s own
+      figures and tables — one idea per slide, action take-away titles, full speaker
+      notes, and layout verified by automated QA gates before delivery.</p>
+    <div class="chips">
+      <span class="chip"><b>Source</b> Rehabilitation of the Spine, 2nd Ed. (Liebenson)</span>
+      <span class="chip"><b>Format</b> 16:9 · PDF + PowerPoint + Outline</span>
+      <span class="chip"><b>Full series</b> 39 chapters · 1,802 slides</span>
+      <span class="chip"><b>Shown here</b> First &amp; last chapter samples</span>
+    </div>
+    <div class="ar-big">إعداد وتقديم الدكتور عزام العرب</div>
+  </div>
+</header>
+
+<section id="ch1">
+  <div class="wrap">
+    <div class="eyebrow">Sample 01 — First chapter</div>
+    <h2>Chapter 1 · Active Care: Its Place in the Management of Spinal Disorders</h2>
+    <p class="section-lead">The opening chapter of the book — why active, patient-centred care
+      replaces passive modalities, illustrated with the book’s own figures and rebuilt tables.</p>
+
+    <article class="showcase">
+      <div class="head">
+        <div>
+          <h3>Active Care — Its Place in the Management of Spinal Disorders</h3>
+          <div class="sub">Craig Liebenson · Rehabilitation of the Spine, 2nd Edition (2006)</div>
+        </div>
+        <span class="badge">64 slides</span>
+      </div>
+      <div class="body">
+        <div class="meta">
+          <div class="m"><div class="k">Sections</div><div class="v">7 sections</div></div>
+          <div class="m"><div class="k">Book figures</div><div class="v">Figs. 1.3 – 1.13</div></div>
+          <div class="m"><div class="k">Rebuilt tables</div><div class="v">Tables 1.1 – 1.7</div></div>
+          <div class="m"><div class="k">Speaker notes</div><div class="v">Every slide</div></div>
+        </div>
+        <ul class="feat">
+          <li>Seven sections build the case for reactivation: the diagnostic dilemma, sub-classification, the four rationales for staying active, the deconditioning syndrome, the harms of bed rest, a patient-centred approach, and the trial evidence.</li>
+          <li>Executive slide rules: one idea per slide, action titles, ≤6 short bullets, ≥18pt body text, 30–40% whitespace.</li>
+          <li>Every slide carries attribution — presenter, university (Arabic + English), book reference and slide number.</li>
+        </ul>
+        <div class="gallery">
+          <figure><img src="assets/img01.jpg" alt="Ch1 title slide"><figcaption>Title slide</figcaption></figure>
+          <figure><img src="assets/img02.jpg" alt="Ch1 four rationales"><figcaption>The four rationales for active care</figcaption></figure>
+          <figure><img src="assets/img03.jpg" alt="Ch1 performance tests figure"><figcaption>Book figures — performance tests</figcaption></figure>
+          <figure><img src="assets/img04.jpg" alt="Ch1 fear avoidance model figure"><figcaption>Figure — the fear–avoidance model</figcaption></figure>
+          <figure><img src="assets/img05.jpg" alt="Ch1 summary"><figcaption>Summary — take into clinic</figcaption></figure>
+          <figure><img src="assets/img06.jpg" alt="Ch1 closing slide"><figcaption>Closing slide</figcaption></figure>
+        </div>
+        <div class="actions">
+          <a class="btn primary" href="files/SAMPLE-01-First-Ch1-Example-University-Lecture-PREVIEW.pdf">View PDF preview</a>
+          <a class="btn gold" href="files/SAMPLE-01-First-Ch1-Example-University-Lecture.pptx" download>Download PowerPoint</a>
+        </div>
+        <p class="note">Privacy note: inside the sample files the presenter/university names are replaced with examples
+        (“Example University / Dr. Example”). The production originals carry the real attribution throughout.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="ch39" class="alt">
+  <div class="wrap">
+    <div class="eyebrow">Sample 39 — Last chapter</div>
+    <h2>Chapter 39 · From Guidelines to Practice: What is the Practitioner’s Role?</h2>
+    <p class="section-lead">The book’s closing chapter — putting guidelines into real clinical
+      practice, with the audit cycle and implementation toolkit as the finale.</p>
+
+    <article class="showcase">
+      <div class="head">
+        <div>
+          <h3>From Guidelines to Practice: What is the Practitioner’s Role?</h3>
+          <div class="sub">Alan Breen · Rehabilitation of the Spine, 2nd Edition (2006)</div>
+        </div>
+        <span class="badge">41 slides</span>
+      </div>
+      <div class="body">
+        <div class="meta">
+          <div class="m"><div class="k">Sections</div><div class="v">11 sections</div></div>
+          <div class="m"><div class="k">Book figures</div><div class="v">Fig. 39.1 &amp; 39.2</div></div>
+          <div class="m"><div class="k">Rebuilt tables</div><div class="v">Tables 39.1 – 39.4</div></div>
+          <div class="m"><div class="k">Speaker notes</div><div class="v">Every slide</div></div>
+        </div>
+        <ul class="feat">
+          <li>Traces guidelines from definition (“tools, not rules”) through history, RCT limitations, AGREE appraisal, semantic pitfalls, implementation barriers, and the audit loop (IMRCI toolkit).</li>
+          <li>Both book figures are embedded and captioned; all four tables are rebuilt as native, editable PowerPoint tables.</li>
+          <li>Closes the book with its finale slide: “Guidelines guide. Practitioners decide.”</li>
+        </ul>
+        <div class="gallery">
+          <figure><img src="assets/img07.jpg" alt="Ch39 title slide"><figcaption>Title slide</figcaption></figure>
+          <figure><img src="assets/img08.jpg" alt="Ch39 figure 39.1 route to standards"><figcaption>Fig. 39.1 — research to standards</figcaption></figure>
+          <figure><img src="assets/img09.jpg" alt="Ch39 figure 39.2 audit cycle"><figcaption>Fig. 39.2 — the audit cycle</figcaption></figure>
+          <figure><img src="assets/img10.jpg" alt="Ch39 closing slide"><figcaption>Book-finale closing slide</figcaption></figure>
+        </div>
+        <div class="actions">
+          <a class="btn primary" href="files/SAMPLE-39-Last-Ch39-Example-University-Lecture-PREVIEW.pdf">View PDF preview</a>
+          <a class="btn gold" href="files/SAMPLE-39-Last-Ch39-Example-University-Lecture.pptx" download>Download PowerPoint</a>
+        </div>
+        <p class="note">Privacy note: inside the sample files the presenter/university names are replaced with examples
+        (“Example University / Dr. Example”). The production originals carry the real attribution throughout.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <div class="eyebrow">How the decks are made</div>
+    <h2>From book PDF to classroom-ready deck</h2>
+    <div class="steps">
+      <div class="step"><div class="n">01</div><h3>Extract</h3><p>Chapter text and figures are extracted from the source PDF at 300 dpi; every figure is cropped and visually verified.</p></div>
+      <div class="step"><div class="n">02</div><h3>Plan</h3><p>One idea per slide with action take-away titles; dense material is split across slides instead of shrinking text.</p></div>
+      <div class="step"><div class="n">03</div><h3>Build</h3><p>16:9 decks in a strict design system — book figures, native tables, cards and stats instead of walls of text.</p></div>
+      <div class="step"><div class="n">04</div><h3>QA gates</h3><p>Automated checks for bounds, picture/text overlap, font floors, text coverage and rendered-word spill — all must pass.</p></div>
+      <div class="step"><div class="n">05</div><h3>Deliver</h3><p>PowerPoint + PDF preview + text outline, with speaker notes on every slide and attribution throughout.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="spec" class="alt">
+  <div class="wrap">
+    <div class="eyebrow">Design system</div>
+    <h2>Consistent by rule, not by taste</h2>
+    <div class="spec">
+      <div class="card">
+        <h3>Palette</h3>
+        <p>One dark, one primary, one accent — red is reserved for semantic alerts only.</p>
+        <div class="swatches">
+          <span class="sw" style="background:#0E2236" title="Navy #0E2236"></span>
+          <span class="sw" style="background:#1F7A8C" title="Teal #1F7A8C"></span>
+          <span class="sw" style="background:#C4932A" title="Gold #C4932A"></span>
+          <span class="sw" style="background:#F4F6F8" title="Light #F4F6F8"></span>
+        </div>
+        <p><b>Navy</b> #0E2236 · <b>Teal</b> #1F7A8C · <b>Gold</b> #C4932A</p>
+      </div>
+      <div class="card">
+        <h3>Typography</h3>
+        <p><b>Segoe UI</b> for titles &amp; numbers · <b>Calibri</b> for body · <b>Arial</b> for Arabic (RTL).</p>
+        <p>Body ≥18pt · labels/footers ≥14pt · left-aligned grid · no animations.</p>
+      </div>
+      <div class="card">
+        <h3>Content rules</h3>
+        <p>≤6 bullets ≈6 words each · no paragraph over 2 lines · 30–40% whitespace · detail lives in speaker notes.</p>
+      </div>
+      <div class="card">
+        <h3>Attribution</h3>
+        <p>Presenter + university lockup on the title slide, footer trio on every content slide, and document core properties.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="name">Prepared &amp; presented by Dr. Azzam Alarab</div>
+      <div>Medical lecture decks · Rehabilitation of the Spine, 2nd Edition — sample portfolio: first &amp; last chapters.</div>
+    </div>
+    <div class="ar">جامعة فلسطين الأهلية</div>
+  </div>
+</footer>
+
+<div class="lb" id="lightbox" aria-hidden="true">
+  <button class="x" id="lbClose" aria-label="Close">×</button>
+  <img id="lbImg" alt="">
+</div>
+<script>
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery img').forEach(img => {
+    img.addEventListener('click', () => { lbImg.src = img.src; lb.classList.add('open'); lb.setAttribute('aria-hidden','false'); });
+  });
+  const close = () => { lb.classList.remove('open'); lb.setAttribute('aria-hidden','true'); };
+  document.getElementById('lbClose').addEventListener('click', close);
+  lb.addEventListener('click', e => { if (e.target === lb) close(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+</script>
+</body>
+</html>
